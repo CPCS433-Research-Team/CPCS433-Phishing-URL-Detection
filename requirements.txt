@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+torch>=2.2,<3
+ucimlrepo==0.0.7
+tldextract>=5.1,<6
